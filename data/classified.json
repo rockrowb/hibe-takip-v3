@@ -1,287 +1,287 @@
 {
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "source_status": {
     "ka_gov": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 3,
-      "diag": "/destekler -> HTTP 200, 605371 byte HTML, 29 link, 23 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 605345 byte HTML, 29 link, 23 olası duyuru"
     },
     "teknofest": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 22,
       "diag": "/tr/duyurular/ -> HTTP 200, 149055 byte HTML, 105 link, 39 olası duyuru"
     },
     "horizon_avrupa": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 50,
-      "diag": "/tr/haberler -> HTTP 200, 40439 byte HTML, 122 link, 55 olası duyuru"
+      "diag": "/tr/haberler -> HTTP 200, 40460 byte HTML, 122 link, 55 olası duyuru"
     },
     "yatirimadestek": {
       "ok": false,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 0,
       "diag": "/gelismis-arama -> HTTP 200, 3855 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 3623 byte HTML, 0 link, 0 olası duyuru | /gelismis-arama (Playwright) -> HTTP 200, 81551 byte HTML, 9 link, 0 olası duyuru [Playwright ile]"
     },
     "kosgeb": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 46,
       "diag": "/ -> HTTP 200, 111790 byte HTML, 160 link, 75 olası duyuru"
     },
     "iskur": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 69,
       "diag": "/duyurular/ -> HTTP 200, 208210 byte HTML, 327 link, 157 olası duyuru"
     },
     "tkdk": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 27,
-      "diag": "/Duyurular -> HTTP 200, 30214 byte HTML, 92 link, 29 olası duyuru"
+      "diag": "/Duyurular -> HTTP 200, 30216 byte HTML, 92 link, 29 olası duyuru"
     },
     "tubitak": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 18,
-      "diag": "/tr/duyuru -> HTTP 200, 94276 byte HTML, 212 link, 18 olası duyuru"
+      "diag": "/tr/duyuru -> HTTP 200, 94382 byte HTML, 212 link, 18 olası duyuru"
     },
     "ticaret_bakanligi": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 4,
-      "diag": "/destekler -> HTTP 200, 56294 byte HTML, 161 link, 5 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 56201 byte HTML, 161 link, 5 olası duyuru"
     },
     "ua_erasmus": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 52,
       "diag": "/anasayfa/icerikler/teklif-cagrilari-ve-rehberler/ -> HTTP 200, 91079 byte HTML, 210 link, 151 olası duyuru"
     },
     "unesco_turkiye": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 82,
-      "diag": "/ -> HTTP 200, 2516989 byte HTML, 123 link, 82 olası duyuru"
+      "diag": "/ -> HTTP 200, 639429 byte HTML, 118 link, 82 olası duyuru"
     },
     "sivil_dusun": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 25,
       "diag": "/kategori/fon-hibe-destek-duyurulari/ -> HTTP 200, 153312 byte HTML, 92 link, 28 olası duyuru"
     },
     "sivil_alan": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 15,
       "diag": "/category/hibe-duyurulari/ -> HTTP 200, 164084 byte HTML, 122 link, 44 olası duyuru"
     },
     "undp_turkiye": {
       "ok": false,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 0,
       "diag": "/turkiye/news -> HTTP 403 | /turkiye/press-releases -> HTTP 403 | /turkiye/procurement-notices -> HTTP 403 | /turkiye/news (Playwright) -> HTTP 200, 302 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
     },
     "eu_funding_portal": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 69,
-      "diag": "/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals?isExactMatch=true&status=31094501,31094502,31094503&order=DESC&pageNumber=1&pageSize=50&sortBy=startDate -> HTTP 200, 59961 byte HTML, 1 link, 0 olası duyuru | /info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals?isExactMatch=true&status=31094501,31094502,31094503&order=DESC&pageNumber=1&pageSize=50&sortBy=startDate (Playwright) -> HTTP 200, 584233 byte HTML, 83 link, 72 olası duyuru [Playwright ile]"
+      "diag": "/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals?isExactMatch=true&status=31094501,31094502,31094503&order=DESC&pageNumber=1&pageSize=50&sortBy=startDate -> HTTP 200, 59961 byte HTML, 1 link, 0 olası duyuru | /info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals?isExactMatch=true&status=31094501,31094502,31094503&order=DESC&pageNumber=1&pageSize=50&sortBy=startDate (Playwright) -> HTTP 200, 590500 byte HTML, 83 link, 72 olası duyuru [Playwright ile]"
     },
     "opusunity": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 3,
-      "diag": "/@projeyonetimi -> HTTP 200, 157327 byte HTML, 16 link, 3 olası duyuru"
+      "diag": "/@projeyonetimi -> HTTP 200, 157461 byte HTML, 16 link, 3 olası duyuru"
     },
     "stgm": {
       "ok": false,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 0,
       "diag": "/hibe-duyurulari -> HTTP 403 | /hibe-duyurulari (Playwright) -> HTTP 200, 44771 byte HTML, 2 link, 0 olası duyuru [Playwright ile]"
     },
     "cssp": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 9,
       "diag": "/ihaleler -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: /ihaleler (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)'))) | /duyurular -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)'))) | / -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)'))) | /ihaleler (Playwright) -> HTTP 200, 32629 byte HTML, 44 link, 9 olası duyuru [Playwright ile]"
     },
     "ktb": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 349,
-      "diag": "/TR-9857/duyurular.html -> HTTP 404 | /duyurular -> HTTP 404 | / -> HTTP 200, 212828 byte HTML, 579 link, 384 olası duyuru"
+      "diag": "/TR-9857/duyurular.html -> HTTP 404 | /duyurular -> HTTP 404 | / -> HTTP 200, 212915 byte HTML, 579 link, 384 olası duyuru"
     },
     "tarim_orman": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 67,
-      "diag": "/Haberler -> HTTP 404 | /Duyuru -> HTTP 200, 16161 byte HTML, 4 link, 2 olası duyuru | / -> HTTP 200, 377029 byte HTML, 269 link, 195 olası duyuru"
+      "diag": "/Haberler -> HTTP 404 | /Duyuru -> HTTP 200, 16161 byte HTML, 4 link, 2 olası duyuru | / -> HTTP 200, 377046 byte HTML, 269 link, 195 olası duyuru"
     },
     "gsb": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 22,
-      "diag": "/Haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> HTTP 200, 54024 byte HTML, 106 link, 59 olası duyuru"
+      "diag": "/Haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> HTTP 200, 54203 byte HTML, 106 link, 59 olası duyuru"
     },
     "istka": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 24,
       "diag": "/destekler -> HTTP 404 | /tr/basvuru-cagrilari -> HTTP 404 | /duyurular -> HTTP 200, 134648 byte HTML, 127 link, 60 olası duyuru"
     },
     "ankaraka": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 72,
-      "diag": "/ajans-destek-programlari -> HTTP 200, 54719 byte HTML, 124 link, 87 olası duyuru"
+      "diag": "/ajans-destek-programlari -> HTTP 200, 54723 byte HTML, 124 link, 87 olası duyuru"
     },
     "izka": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 16,
       "diag": "/destekler -> HTTP 200, 74714 byte HTML, 55 link, 21 olası duyuru"
     },
     "bebka": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 28,
-      "diag": "/destekler -> HTTP 200, 147464 byte HTML, 147 link, 65 olası duyuru | /duyurular -> HTTP 200, 278164 byte HTML, 287 link, 66 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 147464 byte HTML, 147 link, 65 olası duyuru | /duyurular -> HTTP 200, 288355 byte HTML, 287 link, 66 olası duyuru"
     },
     "karacadag": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 19,
       "diag": "/destekler/ -> HTTP 200, 48798 byte HTML, 54 link, 30 olası duyuru"
     },
     "cka": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 20,
       "diag": "/tr/guncel-destekler -> HTTP 200, 36454 byte HTML, 105 link, 45 olası duyuru"
     },
     "baka": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 1,
       "diag": "/destekler -> HTTP 200, 28249 byte HTML, 86 link, 37 olası duyuru | /duyurular -> HTTP 200, 35525 byte HTML, 94 link, 44 olası duyuru"
     },
     "dogaka": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 76,
       "diag": "/destekler/destekler -> HTTP 200, 45652 byte HTML, 185 link, 112 olası duyuru"
     },
     "mevka": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 1,
       "diag": "/destekler/guncel-destek-programlari -> HTTP 404 | /destekler/guncel-destek-programlari (Playwright) -> HTTP 200, 4843 byte HTML, 5 link, 1 olası duyuru [Playwright ile]"
     },
     "oka": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 45,
-      "diag": "/ -> HTTP 200, 123238 byte HTML, 280 link, 64 olası duyuru"
+      "diag": "/ -> HTTP 200, 123631 byte HTML, 280 link, 64 olası duyuru"
     },
     "doka": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 21,
       "diag": "/acik-destekler -> HTTP 404 | /destekler -> HTTP 404 | / -> HTTP 200, 247763 byte HTML, 136 link, 53 olası duyuru"
     },
     "oran": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 77,
       "diag": "/destekler -> HTTP 404 | /duyurular -> HTTP 200, 108085 byte HTML, 184 link, 120 olası duyuru"
     },
     "marka": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 3,
-      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> HTTP 200, 482747 byte HTML, 644 link, 180 olası duyuru"
+      "diag": "/destekler -> HTTP 404 | /duyurular -> HTTP 200, 482747 byte HTML, 644 link, 180 olası duyuru"
     },
     "gmka": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 40,
       "diag": "/acik-destek-programlari -> HTTP 200, 71676 byte HTML, 95 link, 52 olası duyuru"
     },
     "geka": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 131,
       "diag": "/ -> HTTP 200, 214889 byte HTML, 359 link, 214 olası duyuru"
     },
     "ika": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 2,
       "diag": "/destekler -> HTTP 200, 270690 byte HTML, 315 link, 226 olası duyuru | /duyurular -> HTTP 200, 37147 byte HTML, 120 link, 61 olası duyuru"
     },
     "trakyaka": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 53,
-      "diag": "/tr/33286/DESTEKLER -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler -> HTTP 404 | /tr/33286/DESTEKLER (Playwright) -> HTTP 200, 71825 byte HTML, 132 link, 83 olası duyuru [Playwright ile]"
+      "diag": "/tr/33286/DESTEKLER -> HTTP 200, 31413 byte HTML, 132 link, 83 olası duyuru"
     },
     "zafer": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 80,
       "diag": "/destekler -> HTTP 200, 262000 byte HTML, 165 link, 83 olası duyuru"
     },
     "ahika": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 51,
       "diag": "/destekler -> HTTP 200, 29060 byte HTML, 147 link, 85 olası duyuru"
     },
     "kuzka": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 115,
-      "diag": "/ -> HTTP 200, 913030 byte HTML, 259 link, 144 olası duyuru"
+      "diag": "/ -> HTTP 200, 913056 byte HTML, 259 link, 144 olası duyuru"
     },
     "kudaka": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 126,
-      "diag": "/home -> HTTP 200, 101745 byte HTML, 196 link, 135 olası duyuru"
+      "diag": "/home -> HTTP 200, 101694 byte HTML, 196 link, 135 olası duyuru"
     },
     "serka": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 145,
       "diag": "/destekler -> HTTP 200, 61685 byte HTML, 256 link, 198 olası duyuru"
     },
     "daka": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 28,
       "diag": "/destekler -> HTTP 200, 51353 byte HTML, 72 link, 49 olası duyuru"
     },
     "fka": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 65,
-      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> HTTP 404 | / -> HTTP 200, 66598 byte HTML, 167 link, 73 olası duyuru"
+      "diag": "/destekler -> HTTP 404 | /duyurular -> HTTP 404 | / -> HTTP 200, 66598 byte HTML, 167 link, 73 olası duyuru"
     },
     "dika": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 27,
       "diag": "/destekler -> HTTP 200, 58243 byte HTML, 161 link, 61 olası duyuru"
     },
     "bakka": {
       "ok": true,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "found": 34,
-      "diag": "/duyurular -> HTTP 200, 293572 byte HTML, 108 link, 68 olası duyuru"
+      "diag": "/duyurular -> HTTP 200, 293815 byte HTML, 108 link, 68 olası duyuru"
     }
   },
   "items": {
@@ -44963,6 +44963,130 @@
       "source": "TRAKYAKA (Trakya Kalkınma Ajansı)",
       "source_id": "trakyaka",
       "first_seen": "2026-12-03",
+      "olasi_tur": "hibe_olabilir"
+    },
+    "https://ufukavrupa.org.tr/tr/haberler/ufuk-avrupa-misyonlari-2027-bilgi-gunleri-ve-proje-pazari": {
+      "title": "Ufuk Avrupa Misyonları 2027 Bilgi Günleri ve Proje Pazarı",
+      "url": "https://ufukavrupa.org.tr/tr/haberler/ufuk-avrupa-misyonlari-2027-bilgi-gunleri-ve-proje-pazari",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Ufuk Avrupa (Horizon Europe) Türkiye Ulusal Koordinasyon Ofisi",
+      "source_id": "horizon_avrupa",
+      "first_seen": "2026-12-04",
+      "olasi_tur": "belirsiz"
+    },
+    "https://tubitak.gov.tr/tr/duyuru/4008-ozel-gereksinimli-bireylere-yonelik-kapsayici-toplum-uygulamalari-destekleme-programinin-5-cagrisi-yayinlandi": {
+      "title": "4008-Özel Gereksinimli Bireylere Yönelik Kapsayıcı Toplum Uygulamaları Destekleme Programının 5. Çağrısı Yayınlandı",
+      "url": "https://tubitak.gov.tr/tr/duyuru/4008-ozel-gereksinimli-bireylere-yonelik-kapsayici-toplum-uygulamalari-destekleme-programinin-5-cagrisi-yayinlandi",
+      "date": null,
+      "on_tarihler": [],
+      "source": "TÜBİTAK",
+      "source_id": "tubitak",
+      "first_seen": "2026-12-04",
+      "olasi_tur": "hibe_olabilir"
+    },
+    "https://www.ktb.gov.tr/TR-480532/unescodan-mujdeli-haberler-gelmeye-devam-ediyor-simdi-de-yaylacilik-gelenegimiz-listede.html": {
+      "title": "UNESCO’DAN MÜJDELİ HABERLER GELMEYE DEVAM EDİYOR! ŞİMDİ DE YAYLACILIK GELENEĞİMİZ LİSTEDE",
+      "url": "https://www.ktb.gov.tr/TR-480532/unescodan-mujdeli-haberler-gelmeye-devam-ediyor-simdi-de-yaylacilik-gelenegimiz-listede.html",
+      "date": "2026-12-03",
+      "on_tarihler": [],
+      "source": "Kültür ve Turizm Bakanlığı",
+      "source_id": "ktb",
+      "first_seen": "2026-12-04",
+      "olasi_tur": "belirsiz"
+    },
+    "https://www.tarimorman.gov.tr/Haber/7417/Doga-Koruma-Ve-Milli-Parklar-Genel-Mudurlugu-406-Sozlesmeli-Personel-Alacak": {
+      "title": "DOĞA KORUMA VE MİLLİ PARKLAR GENEL MÜDÜRLÜĞÜ 406 SÖZLEŞMELİ PERSONEL ALACAK",
+      "url": "https://www.tarimorman.gov.tr/Haber/7417/Doga-Koruma-Ve-Milli-Parklar-Genel-Mudurlugu-406-Sozlesmeli-Personel-Alacak",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Tarım ve Orman Bakanlığı",
+      "source_id": "tarim_orman",
+      "first_seen": "2026-12-04",
+      "olasi_tur": "belirsiz"
+    },
+    "https://www.tarimorman.gov.tr/Haber/7416/Bakan-Yumakli-Sanayiye-Aktarilan-Sut-9-Ayda-88-Milyon-Tona-Ulasti": {
+      "title": "BAKAN YUMAKLI: “SANAYİYE AKTARILAN SÜT 9 AYDA 8,8 MİLYON TONA ULAŞTI”",
+      "url": "https://www.tarimorman.gov.tr/Haber/7416/Bakan-Yumakli-Sanayiye-Aktarilan-Sut-9-Ayda-88-Milyon-Tona-Ulasti",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Tarım ve Orman Bakanlığı",
+      "source_id": "tarim_orman",
+      "first_seen": "2026-12-04",
+      "olasi_tur": "belirsiz"
+    },
+    "https://www.tarimorman.gov.tr/Duyuru/2753/Kayseri-Kocasinan-Jeotermal-Kaynakli-Sera-Tarima-Dayali-Ihtisas-Organize-Sanayi-Bolgesine-Ait-1_5000-Olcekli-Nazim-Imar-Plani-Degisikligi-Ve-1_1000-Olcekli-Uygulama-Imar-Plani-Onayinin-Duyurusu": {
+      "title": "Kayseri Kocasinan Jeotermal Kaynaklı Sera Tarıma Dayalı İhtisas Organize Sanayi  ...",
+      "url": "https://www.tarimorman.gov.tr/Duyuru/2753/Kayseri-Kocasinan-Jeotermal-Kaynakli-Sera-Tarima-Dayali-Ihtisas-Organize-Sanayi-Bolgesine-Ait-1_5000-Olcekli-Nazim-Imar-Plani-Degisikligi-Ve-1_1000-Olcekli-Uygulama-Imar-Plani-Onayinin-Duyurusu",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Tarım ve Orman Bakanlığı",
+      "source_id": "tarim_orman",
+      "first_seen": "2026-12-04",
+      "olasi_tur": "belirsiz"
+    },
+    "https://www.gsb.gov.tr/tr/haber-detay/305567-bakan-bak-ozel-sporcular-down-yuzme-milli-takimini-kabul-etti": {
+      "title": "BAKAN BAK ÖZEL SPORCULAR DOWN YÜZME MİLLİ TAKIMINI KABUL ETTİ18.11.2026",
+      "url": "https://www.gsb.gov.tr/tr/haber-detay/305567-bakan-bak-ozel-sporcular-down-yuzme-milli-takimini-kabul-etti",
+      "date": "2026-11-18",
+      "on_tarihler": [
+        "2026-11-18"
+      ],
+      "source": "Gençlik ve Spor Bakanlığı",
+      "source_id": "gsb",
+      "first_seen": "2026-12-04",
+      "olasi_tur": "belirsiz"
+    },
+    "https://oka.gov.tr/duyuru/2026-yili-ihracatta-ikiz-donusum-teknik-destek-programi-5-donem-eylul-ekim-desteklenmeye-hak-kazanan-projeler-aciklanmistir": {
+      "title": "04ARALIK2026 Yılı İhracatta İkiz Dönüşüm Teknik Destek Programı 5. Dönem (Eylül-Ekim) Desteklenmeye Hak Kazanan Projeler Açıklanmıştır",
+      "url": "https://oka.gov.tr/duyuru/2026-yili-ihracatta-ikiz-donusum-teknik-destek-programi-5-donem-eylul-ekim-desteklenmeye-hak-kazanan-projeler-aciklanmistir",
+      "date": "2026-12-04",
+      "on_tarihler": [],
+      "source": "OKA (Orta Karadeniz Kalkınma Ajansı)",
+      "source_id": "oka",
+      "first_seen": "2026-12-04",
+      "olasi_tur": "hibe_olabilir"
+    },
+    "https://oka.gov.tr/duyuru/2026-yili-anadoludakiler-turizm-ve-yoresel-degerler-teknik-destek-programi-5-donem-eylul-ekim-desteklenmeye-hak-kazanan-projeler-aciklanmistir": {
+      "title": "04ARALIK2026 Yılı Anadoludakiler: Turizm ve Yöresel Değerler Teknik Destek Programı 5. Dönem (Eylül-Ekim) Desteklenmeye Hak Kazanan Projeler Açıklanmıştır",
+      "url": "https://oka.gov.tr/duyuru/2026-yili-anadoludakiler-turizm-ve-yoresel-degerler-teknik-destek-programi-5-donem-eylul-ekim-desteklenmeye-hak-kazanan-projeler-aciklanmistir",
+      "date": "2026-12-04",
+      "on_tarihler": [],
+      "source": "OKA (Orta Karadeniz Kalkınma Ajansı)",
+      "source_id": "oka",
+      "first_seen": "2026-12-04",
+      "olasi_tur": "hibe_olabilir"
+    },
+    "https://oka.gov.tr/duyuru/2026-yili-sosyal-kalkinma-ve-girisimcilik-teknik-destek-programi-5-donem-eylul-ekim-desteklenmeye-hak-kazanan-projeler-aciklanmistir": {
+      "title": "04ARALIK2026 Yılı Sosyal Kalkınma ve Girişimcilik Teknik Destek Programı 5. Dönem (Eylül-Ekim) Desteklenmeye Hak Kazanan Projeler Açıklanmıştır",
+      "url": "https://oka.gov.tr/duyuru/2026-yili-sosyal-kalkinma-ve-girisimcilik-teknik-destek-programi-5-donem-eylul-ekim-desteklenmeye-hak-kazanan-projeler-aciklanmistir",
+      "date": "2026-12-04",
+      "on_tarihler": [],
+      "source": "OKA (Orta Karadeniz Kalkınma Ajansı)",
+      "source_id": "oka",
+      "first_seen": "2026-12-04",
+      "olasi_tur": "hibe_olabilir"
+    },
+    "https://kudaka.gov.tr/haber/erzincan-tulum-peyniri-icin-yayladan-pazara-yol-haritasi/731": {
+      "title": "Erzincan Tulum Peyniri İçin Yayladan Pazara Yol Haritası03.12.2026 Perşembe",
+      "url": "https://kudaka.gov.tr/haber/erzincan-tulum-peyniri-icin-yayladan-pazara-yol-haritasi/731",
+      "date": "2026-12-03",
+      "on_tarihler": [
+        "2026-12-03"
+      ],
+      "source": "KUDAKA (Kuzeydoğu Anadolu Kalkınma Ajansı)",
+      "source_id": "kudaka",
+      "first_seen": "2026-12-04",
+      "olasi_tur": "belirsiz"
+    },
+    "https://bakka.gov.tr/duyuru/milli-teknoloji-uzmanlik-programlari-basliyor": {
+      "title": "Milli Teknoloji Uzmanlık Programları Başlıyor!",
+      "url": "https://bakka.gov.tr/duyuru/milli-teknoloji-uzmanlik-programlari-basliyor",
+      "date": null,
+      "on_tarihler": [],
+      "source": "BAKKA (Batı Karadeniz Kalkınma Ajansı)",
+      "source_id": "bakka",
+      "first_seen": "2026-12-04",
       "olasi_tur": "hibe_olabilir"
     }
   }
