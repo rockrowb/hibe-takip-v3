@@ -1,285 +1,285 @@
 {
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "source_status": {
     "ka_gov": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 3,
       "diag": "/destekler -> HTTP 200, 605372 byte HTML, 29 link, 23 olası duyuru"
     },
     "teknofest": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 26,
       "diag": "/tr/duyurular/ -> HTTP 200, 146842 byte HTML, 103 link, 38 olası duyuru"
     },
     "horizon_avrupa": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 50,
-      "diag": "/tr/haberler -> HTTP 200, 40897 byte HTML, 122 link, 55 olası duyuru"
+      "diag": "/tr/haberler -> HTTP 200, 40846 byte HTML, 122 link, 55 olası duyuru"
     },
     "yatirimadestek": {
       "ok": false,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 0,
       "diag": "/gelismis-arama -> HTTP 200, 3855 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 3623 byte HTML, 0 link, 0 olası duyuru | /gelismis-arama (Playwright) -> HTTP 200, 81551 byte HTML, 9 link, 0 olası duyuru [Playwright ile]"
     },
     "kosgeb": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 46,
       "diag": "/ -> HTTP 200, 110653 byte HTML, 159 link, 75 olası duyuru"
     },
     "iskur": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 69,
-      "diag": "/duyurular/ -> HTTP 200, 208210 byte HTML, 327 link, 157 olası duyuru"
+      "diag": "/duyurular/ -> HTTP 200, 207999 byte HTML, 327 link, 157 olası duyuru"
     },
     "tkdk": {
       "ok": false,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 0,
       "diag": "/Duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyurular (Playwright) -> hata: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"https://www.tkdk.gov.tr/Duyurular\", waiting until \"networkidle\"\n"
     },
     "tubitak": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 18,
       "diag": "/tr/duyuru -> HTTP 200, 94534 byte HTML, 212 link, 18 olası duyuru"
     },
     "ticaret_bakanligi": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 4,
       "diag": "/destekler -> HTTP 200, 56181 byte HTML, 161 link, 5 olası duyuru"
     },
     "ua_erasmus": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 52,
       "diag": "/anasayfa/icerikler/teklif-cagrilari-ve-rehberler/ -> HTTP 200, 91101 byte HTML, 210 link, 151 olası duyuru"
     },
     "unesco_turkiye": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 82,
-      "diag": "/ -> HTTP 200, 497448 byte HTML, 117 link, 82 olası duyuru"
+      "diag": "/ -> HTTP 200, 740235 byte HTML, 118 link, 82 olası duyuru"
     },
     "sivil_dusun": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 25,
       "diag": "/kategori/fon-hibe-destek-duyurulari/ -> HTTP 200, 153333 byte HTML, 92 link, 28 olası duyuru"
     },
     "sivil_alan": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 15,
       "diag": "/category/hibe-duyurulari/ -> HTTP 200, 164587 byte HTML, 122 link, 44 olası duyuru"
     },
     "undp_turkiye": {
       "ok": false,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 0,
-      "diag": "/turkiye/news -> HTTP 403 | /turkiye/press-releases -> HTTP 403 | /turkiye/procurement-notices -> HTTP 403 | /turkiye/news (Playwright) -> HTTP 200, 300 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "diag": "/turkiye/news -> HTTP 403 | /turkiye/press-releases -> HTTP 403 | /turkiye/procurement-notices -> HTTP 403 | /turkiye/news (Playwright) -> HTTP 200, 302 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
     },
     "eu_funding_portal": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 69,
       "diag": "/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals?isExactMatch=true&status=31094501,31094502,31094503&order=DESC&pageNumber=1&pageSize=50&sortBy=startDate -> HTTP 200, 59960 byte HTML, 1 link, 0 olası duyuru | /info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals?isExactMatch=true&status=31094501,31094502,31094503&order=DESC&pageNumber=1&pageSize=50&sortBy=startDate (Playwright) -> HTTP 200, 584233 byte HTML, 83 link, 72 olası duyuru [Playwright ile]"
     },
     "opusunity": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 3,
-      "diag": "/@projeyonetimi -> HTTP 200, 157327 byte HTML, 16 link, 3 olası duyuru"
+      "diag": "/@projeyonetimi -> HTTP 200, 157461 byte HTML, 16 link, 3 olası duyuru"
     },
     "stgm": {
       "ok": false,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 0,
-      "diag": "/hibe-duyurulari -> HTTP 403 | /hibe-duyurulari (Playwright) -> HTTP 200, 44815 byte HTML, 2 link, 0 olası duyuru [Playwright ile]"
+      "diag": "/hibe-duyurulari -> HTTP 403 | /hibe-duyurulari (Playwright) -> HTTP 200, 44813 byte HTML, 2 link, 0 olası duyuru [Playwright ile]"
     },
     "cssp": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 9,
       "diag": "/ihaleler -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: /ihaleler (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)'))) | /duyurular -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)'))) | / -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)'))) | /ihaleler (Playwright) -> HTTP 200, 32631 byte HTML, 44 link, 9 olası duyuru [Playwright ile]"
     },
     "ktb": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 349,
       "diag": "/TR-9857/duyurular.html -> HTTP 404 | /duyurular -> HTTP 404 | / -> HTTP 200, 213103 byte HTML, 579 link, 384 olası duyuru"
     },
     "tarim_orman": {
       "ok": false,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 0,
       "diag": "/Haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyuru -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Haberler (Playwright) -> hata: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"https://www.tarimorman.gov.tr/Haberler\", waiting until \"networkidle\"\n"
     },
     "gsb": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 22,
-      "diag": "/Haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> HTTP 200, 54766 byte HTML, 106 link, 59 olası duyuru"
+      "diag": "/Haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> HTTP 200, 54912 byte HTML, 106 link, 59 olası duyuru"
     },
     "istka": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 24,
       "diag": "/destekler -> HTTP 404 | /tr/basvuru-cagrilari -> HTTP 404 | /duyurular -> HTTP 200, 133937 byte HTML, 127 link, 60 olası duyuru"
     },
     "ankaraka": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 72,
       "diag": "/ajans-destek-programlari -> HTTP 200, 54719 byte HTML, 124 link, 87 olası duyuru"
     },
     "izka": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 16,
       "diag": "/destekler -> HTTP 200, 75783 byte HTML, 56 link, 21 olası duyuru"
     },
     "bebka": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 28,
       "diag": "/destekler -> HTTP 200, 147660 byte HTML, 147 link, 65 olası duyuru | /duyurular -> HTTP 200, 279363 byte HTML, 287 link, 66 olası duyuru"
     },
     "karacadag": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 19,
       "diag": "/destekler/ -> HTTP 200, 48798 byte HTML, 54 link, 30 olası duyuru"
     },
     "cka": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 20,
       "diag": "/tr/guncel-destekler -> HTTP 200, 36454 byte HTML, 105 link, 45 olası duyuru"
     },
     "baka": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 1,
       "diag": "/destekler -> HTTP 200, 28249 byte HTML, 86 link, 37 olası duyuru | /duyurular -> HTTP 200, 35563 byte HTML, 94 link, 44 olası duyuru"
     },
     "dogaka": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 76,
       "diag": "/destekler/destekler -> HTTP 200, 45652 byte HTML, 185 link, 112 olası duyuru"
     },
     "mevka": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 1,
       "diag": "/destekler/guncel-destek-programlari -> HTTP 404 | /destekler/guncel-destek-programlari (Playwright) -> HTTP 200, 4843 byte HTML, 5 link, 1 olası duyuru [Playwright ile]"
     },
     "oka": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 45,
       "diag": "/ -> HTTP 200, 123727 byte HTML, 280 link, 64 olası duyuru"
     },
     "doka": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 21,
       "diag": "/acik-destekler -> HTTP 404 | /destekler -> HTTP 404 | / -> HTTP 200, 246409 byte HTML, 135 link, 53 olası duyuru"
     },
     "oran": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 77,
       "diag": "/destekler -> HTTP 404 | /duyurular -> HTTP 200, 108075 byte HTML, 184 link, 120 olası duyuru"
     },
     "marka": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 3,
       "diag": "/destekler -> HTTP 404 | /duyurular -> HTTP 200, 484380 byte HTML, 643 link, 181 olası duyuru"
     },
     "gmka": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 40,
       "diag": "/acik-destek-programlari -> HTTP 200, 71676 byte HTML, 95 link, 52 olası duyuru"
     },
     "geka": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 130,
       "diag": "/ -> HTTP 200, 214152 byte HTML, 358 link, 213 olası duyuru"
     },
     "ika": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 2,
       "diag": "/destekler -> HTTP 200, 270690 byte HTML, 315 link, 226 olası duyuru | /duyurular -> HTTP 200, 37147 byte HTML, 120 link, 61 olası duyuru"
     },
     "trakyaka": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 53,
       "diag": "/tr/33286/DESTEKLER -> HTTP 200, 31325 byte HTML, 132 link, 83 olası duyuru"
     },
     "zafer": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 80,
-      "diag": "/destekler -> HTTP 200, 262007 byte HTML, 165 link, 83 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 261964 byte HTML, 165 link, 83 olası duyuru"
     },
     "ahika": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 51,
       "diag": "/destekler -> HTTP 200, 29060 byte HTML, 147 link, 85 olası duyuru"
     },
     "kuzka": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 115,
-      "diag": "/ -> HTTP 200, 913172 byte HTML, 259 link, 144 olası duyuru"
+      "diag": "/ -> HTTP 200, 913146 byte HTML, 259 link, 144 olası duyuru"
     },
     "kudaka": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 126,
       "diag": "/home -> HTTP 200, 101667 byte HTML, 196 link, 135 olası duyuru"
     },
     "serka": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 145,
       "diag": "/destekler -> HTTP 200, 61685 byte HTML, 256 link, 198 olası duyuru"
     },
     "daka": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 28,
       "diag": "/destekler -> HTTP 200, 51353 byte HTML, 72 link, 49 olası duyuru"
     },
     "fka": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 65,
       "diag": "/destekler -> HTTP 404 | /duyurular -> HTTP 404 | / -> HTTP 200, 66520 byte HTML, 167 link, 73 olası duyuru"
     },
     "dika": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 27,
       "diag": "/destekler -> HTTP 200, 58243 byte HTML, 161 link, 61 olası duyuru"
     },
     "bakka": {
       "ok": true,
-      "checked": "2026-12-12",
+      "checked": "2026-12-13",
       "found": 34,
       "diag": "/duyurular -> HTTP 200, 294286 byte HTML, 108 link, 68 olası duyuru"
     }
@@ -360,7 +360,7 @@
     "provider": "groq",
     "quota_exceeded": false,
     "quota_error": null,
-    "checked_at": "2026-12-12T21:25:27Z",
+    "checked_at": "2026-12-13T20:45:54Z",
     "pending_count": 150
   },
   "items": {
@@ -78878,6 +78878,38 @@
       "source": "Gençlik ve Spor Bakanlığı",
       "source_id": "gsb",
       "first_seen": "2026-12-12",
+      "olasi_tur": "belirsiz"
+    },
+    "https://ufukavrupa.org.tr/tr/haberler/o-cei-projesi-ikinci-acik-cagrisi-basvurulara-acildi-son-basvuru-14-ocak-2027": {
+      "title": "O-CEI Projesi İkinci Açık Çağrısı Başvurulara Açıldı!- Son Başvuru: 14 Ocak 2027",
+      "url": "https://ufukavrupa.org.tr/tr/haberler/o-cei-projesi-ikinci-acik-cagrisi-basvurulara-acildi-son-basvuru-14-ocak-2027",
+      "date": "2027-01-14",
+      "on_tarihler": [],
+      "source": "Ufuk Avrupa (Horizon Europe) Türkiye Ulusal Koordinasyon Ofisi",
+      "source_id": "horizon_avrupa",
+      "first_seen": "2026-12-13",
+      "olasi_tur": "hibe_olabilir"
+    },
+    "https://www.iskur.gov.tr/duyurular/2027-ulusal-staj-programi-basvurulari-uzatildi/": {
+      "title": "2027 Ulusal Staj Programı Başvuruları Uzatıldı!",
+      "url": "https://www.iskur.gov.tr/duyurular/2027-ulusal-staj-programi-basvurulari-uzatildi/",
+      "date": "2026-12-13",
+      "on_tarihler": [],
+      "source": "İŞKUR (Türkiye İş Kurumu)",
+      "source_id": "iskur",
+      "first_seen": "2026-12-13",
+      "olasi_tur": "hibe_olabilir"
+    },
+    "https://www.gsb.gov.tr/tr/haber-detay/305963-bakan-baktan-halkbank-genciz-zirvesinde-genclere-mucadele-tavsiyesi": {
+      "title": "BAKAN BAK’TAN HALKBANK GENÇİZ ZİRVESİ’NDE GENÇLERE MÜCADELE TAVSİYESİ04.12.2026",
+      "url": "https://www.gsb.gov.tr/tr/haber-detay/305963-bakan-baktan-halkbank-genciz-zirvesinde-genclere-mucadele-tavsiyesi",
+      "date": "2026-12-04",
+      "on_tarihler": [
+        "2026-12-04"
+      ],
+      "source": "Gençlik ve Spor Bakanlığı",
+      "source_id": "gsb",
+      "first_seen": "2026-12-13",
       "olasi_tur": "belirsiz"
     }
   }
