@@ -17,7 +17,7 @@
       "ok": true,
       "checked": "2026-12-16",
       "found": 50,
-      "diag": "/tr/haberler -> HTTP 200, 40895 byte HTML, 122 link, 55 olası duyuru"
+      "diag": "/tr/haberler -> HTTP 200, 40843 byte HTML, 122 link, 55 olası duyuru"
     },
     "yatirimadestek": {
       "ok": false,
@@ -29,7 +29,7 @@
       "ok": true,
       "checked": "2026-12-16",
       "found": 46,
-      "diag": "/ -> HTTP 200, 110653 byte HTML, 159 link, 75 olası duyuru"
+      "diag": "/ -> HTTP 200, 110841 byte HTML, 159 link, 75 olası duyuru"
     },
     "iskur": {
       "ok": true,
@@ -52,8 +52,8 @@
     "ticaret_bakanligi": {
       "ok": true,
       "checked": "2026-12-16",
-      "found": 11,
-      "diag": "/destekler -> hata: HTTPSConnectionPool(host='ticaret.gov.tr', port=443): Max retries exceeded with url: /destekler (Caused by NameResolutionError(\"HTTPSConnection(host='ticaret.gov.tr', port=443): Failed to resolve 'ticaret.gov.tr' ([Errno -3] Temporary failure in name resolution)\")) | /duyurular -> HTTP 200, 77116 byte HTML, 217 link, 21 olası duyuru"
+      "found": 4,
+      "diag": "/destekler -> HTTP 200, 56274 byte HTML, 161 link, 5 olası duyuru"
     },
     "ua_erasmus": {
       "ok": true,
@@ -68,16 +68,16 @@
       "diag": "/ -> HTTP 200, 832758 byte HTML, 121 link, 82 olası duyuru"
     },
     "sivil_dusun": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-16",
-      "found": 0,
-      "diag": "/kategori/fon-hibe-destek-duyurulari/ -> HTTP 200, 12007 byte HTML, 0 link, 0 olası duyuru | /kategori/fon-hibe-destek-duyurulari/ (Playwright) -> HTTP 200, 11530 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "found": 25,
+      "diag": "/kategori/fon-hibe-destek-duyurulari/ -> HTTP 200, 153333 byte HTML, 92 link, 28 olası duyuru"
     },
     "sivil_alan": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-16",
-      "found": 0,
-      "diag": "/category/hibe-duyurulari/ -> hata: HTTPSConnectionPool(host='sivilalan.com', port=443): Max retries exceeded with url: /category/hibe-duyurulari/ (Caused by NewConnectionError(\"HTTPSConnection(host='sivilalan.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\")) | /category/hibe-duyurulari/ (Playwright) -> hata: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"https://sivilalan.com/category/hibe-duyurulari/\", waiting until \"networkidle\"\n"
+      "found": 28,
+      "diag": "/category/hibe-duyurulari/ -> HTTP 200, 31109 byte HTML, 97 link, 39 olası duyuru"
     },
     "undp_turkiye": {
       "ok": false,
@@ -95,13 +95,13 @@
       "ok": true,
       "checked": "2026-12-16",
       "found": 3,
-      "diag": "/@projeyonetimi -> HTTP 200, 157327 byte HTML, 16 link, 3 olası duyuru"
+      "diag": "/@projeyonetimi -> HTTP 200, 157461 byte HTML, 16 link, 3 olası duyuru"
     },
     "stgm": {
       "ok": false,
       "checked": "2026-12-16",
       "found": 0,
-      "diag": "/hibe-duyurulari -> HTTP 403 | /hibe-duyurulari (Playwright) -> HTTP 200, 44813 byte HTML, 2 link, 0 olası duyuru [Playwright ile]"
+      "diag": "/hibe-duyurulari -> HTTP 403 | /hibe-duyurulari (Playwright) -> HTTP 200, 45088 byte HTML, 2 link, 0 olası duyuru [Playwright ile]"
     },
     "cssp": {
       "ok": true,
@@ -112,8 +112,8 @@
     "ktb": {
       "ok": true,
       "checked": "2026-12-16",
-      "found": 349,
-      "diag": "/TR-9857/duyurular.html -> HTTP 404 | /duyurular -> HTTP 404 | / -> HTTP 200, 213049 byte HTML, 579 link, 384 olası duyuru"
+      "found": 348,
+      "diag": "/TR-9857/duyurular.html -> HTTP 404 | /duyurular -> HTTP 404 | / -> HTTP 200, 212631 byte HTML, 577 link, 383 olası duyuru"
     },
     "tarim_orman": {
       "ok": false,
@@ -125,19 +125,19 @@
       "ok": true,
       "checked": "2026-12-16",
       "found": 22,
-      "diag": "/Haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> HTTP 200, 54721 byte HTML, 106 link, 59 olası duyuru"
+      "diag": "/Haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> HTTP 200, 54565 byte HTML, 106 link, 59 olası duyuru"
     },
     "istka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-16",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 11884 byte HTML, 0 link, 0 olası duyuru | /tr/basvuru-cagrilari -> HTTP 200, 11841 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 11964 byte HTML, 0 link, 0 olası duyuru | /destekler (Playwright) -> HTTP 200, 11537 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "found": 24,
+      "diag": "/destekler -> HTTP 404 | /tr/basvuru-cagrilari -> HTTP 404 | /duyurular -> HTTP 200, 134009 byte HTML, 127 link, 60 olası duyuru"
     },
     "ankaraka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-16",
-      "found": 0,
-      "diag": "/ajans-destek-programlari -> HTTP 200, 11833 byte HTML, 0 link, 0 olası duyuru | /destekler -> HTTP 200, 11878 byte HTML, 0 link, 0 olası duyuru | /ajans-destek-programlari (Playwright) -> HTTP 200, 11576 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "found": 72,
+      "diag": "/ajans-destek-programlari -> HTTP 200, 55169 byte HTML, 124 link, 87 olası duyuru"
     },
     "izka": {
       "ok": true,
@@ -146,10 +146,10 @@
       "diag": "/destekler -> HTTP 200, 75783 byte HTML, 56 link, 21 olası duyuru"
     },
     "bebka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-16",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 11935 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 11848 byte HTML, 0 link, 0 olası duyuru | /destekler (Playwright) -> HTTP 200, 11483 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "found": 28,
+      "diag": "/destekler -> HTTP 200, 147660 byte HTML, 147 link, 65 olası duyuru | /duyurular -> HTTP 200, 279363 byte HTML, 287 link, 66 olası duyuru"
     },
     "karacadag": {
       "ok": true,
@@ -158,76 +158,76 @@
       "diag": "/destekler/ -> HTTP 200, 48798 byte HTML, 54 link, 30 olası duyuru"
     },
     "cka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-16",
-      "found": 0,
-      "diag": "/tr/guncel-destekler -> HTTP 200, 12130 byte HTML, 0 link, 0 olası duyuru | /tr/guncel-destek -> HTTP 200, 12011 byte HTML, 0 link, 0 olası duyuru | /tr/guncel-destekler (Playwright) -> HTTP 200, 11781 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "found": 20,
+      "diag": "/tr/guncel-destekler -> HTTP 200, 36454 byte HTML, 105 link, 45 olası duyuru"
     },
     "baka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-16",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 11968 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12029 byte HTML, 0 link, 0 olası duyuru | /destekler (Playwright) -> HTTP 200, 11541 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "found": 1,
+      "diag": "/destekler -> HTTP 200, 28249 byte HTML, 86 link, 37 olası duyuru | /duyurular -> HTTP 200, 35563 byte HTML, 94 link, 44 olası duyuru"
     },
     "dogaka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-16",
-      "found": 0,
-      "diag": "/destekler/destekler -> HTTP 200, 12127 byte HTML, 0 link, 0 olası duyuru | /medya/guncel-duyurular -> HTTP 200, 12104 byte HTML, 0 link, 0 olası duyuru | /destekler/destekler (Playwright) -> HTTP 200, 11720 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "found": 76,
+      "diag": "/destekler/destekler -> HTTP 200, 45652 byte HTML, 185 link, 112 olası duyuru"
     },
     "mevka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-16",
-      "found": 0,
-      "diag": "/destekler/guncel-destek-programlari -> HTTP 200, 12163 byte HTML, 0 link, 0 olası duyuru | /destekler/guncel-destek-programlari (Playwright) -> HTTP 200, 11674 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "found": 1,
+      "diag": "/destekler/guncel-destek-programlari -> HTTP 404 | /destekler/guncel-destek-programlari (Playwright) -> HTTP 200, 4843 byte HTML, 5 link, 1 olası duyuru [Playwright ile]"
     },
     "oka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-16",
-      "found": 0,
-      "diag": "/ -> HTTP 200, 12162 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12193 byte HTML, 0 link, 0 olası duyuru | / (Playwright) -> HTTP 200, 11690 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "found": 45,
+      "diag": "/ -> HTTP 200, 123716 byte HTML, 280 link, 64 olası duyuru"
     },
     "doka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-16",
-      "found": 0,
-      "diag": "/acik-destekler -> HTTP 200, 12043 byte HTML, 0 link, 0 olası duyuru | /destekler -> HTTP 200, 12203 byte HTML, 0 link, 0 olası duyuru | / -> HTTP 200, 12102 byte HTML, 0 link, 0 olası duyuru | /acik-destekler (Playwright) -> HTTP 200, 11782 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "found": 21,
+      "diag": "/acik-destekler -> HTTP 404 | /destekler -> HTTP 404 | / -> HTTP 200, 246446 byte HTML, 135 link, 53 olası duyuru"
     },
     "oran": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-16",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 12164 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12144 byte HTML, 0 link, 0 olası duyuru | /destekler (Playwright) -> HTTP 200, 11752 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "found": 77,
+      "diag": "/destekler -> HTTP 404 | /duyurular -> HTTP 200, 108075 byte HTML, 184 link, 120 olası duyuru"
     },
     "marka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-16",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 12040 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 11929 byte HTML, 0 link, 0 olası duyuru | /destekler (Playwright) -> HTTP 200, 11562 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "found": 3,
+      "diag": "/destekler -> HTTP 404 | /duyurular -> HTTP 200, 484380 byte HTML, 643 link, 181 olası duyuru"
     },
     "gmka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-16",
-      "found": 0,
-      "diag": "/acik-destek-programlari -> HTTP 200, 11862 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 11868 byte HTML, 0 link, 0 olası duyuru | /acik-destek-programlari (Playwright) -> hata: Page.goto: net::ERR_CERT_DATE_INVALID at https://www.gmka.gov.tr/acik-destek-programlari\nCall log:\nnavigating to \"https://www.gmka.gov.tr/acik-destek-programlari\", waiting until \"networkidle\"\n"
+      "found": 40,
+      "diag": "/acik-destek-programlari -> HTTP 200, 71676 byte HTML, 95 link, 52 olası duyuru"
     },
     "geka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-16",
-      "found": 0,
-      "diag": "/ -> HTTP 200, 11867 byte HTML, 0 link, 0 olası duyuru | /tr/basvurusu-devam-eden-destekler -> HTTP 200, 11921 byte HTML, 0 link, 0 olası duyuru | / (Playwright) -> HTTP 200, 11468 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "found": 129,
+      "diag": "/ -> HTTP 200, 213499 byte HTML, 357 link, 212 olası duyuru"
     },
     "ika": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-16",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 12208 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12213 byte HTML, 0 link, 0 olası duyuru | /destekler (Playwright) -> HTTP 200, 11776 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "found": 2,
+      "diag": "/destekler -> HTTP 200, 270690 byte HTML, 315 link, 226 olası duyuru | /duyurular -> HTTP 200, 37149 byte HTML, 120 link, 61 olası duyuru"
     },
     "trakyaka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-16",
-      "found": 0,
-      "diag": "/tr/33286/DESTEKLER -> HTTP 200, 11945 byte HTML, 0 link, 0 olası duyuru | /destekler -> HTTP 200, 11967 byte HTML, 0 link, 0 olası duyuru | /tr/33286/DESTEKLER (Playwright) -> HTTP 200, 11543 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "found": 53,
+      "diag": "/tr/33286/DESTEKLER -> HTTP 200, 31325 byte HTML, 132 link, 83 olası duyuru"
     },
     "zafer": {
       "ok": true,
@@ -236,46 +236,46 @@
       "diag": "/destekler -> HTTP 200, 262007 byte HTML, 165 link, 83 olası duyuru"
     },
     "ahika": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-16",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 11909 byte HTML, 0 link, 0 olası duyuru | /haberler -> HTTP 200, 11953 byte HTML, 0 link, 0 olası duyuru | /destekler (Playwright) -> HTTP 200, 11506 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "found": 51,
+      "diag": "/destekler -> HTTP 200, 29060 byte HTML, 147 link, 85 olası duyuru"
     },
     "kuzka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-16",
-      "found": 0,
-      "diag": "/ -> HTTP 200, 12117 byte HTML, 0 link, 0 olası duyuru | /destekler -> HTTP 200, 12155 byte HTML, 0 link, 0 olası duyuru | / (Playwright) -> HTTP 200, 11734 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "found": 115,
+      "diag": "/ -> HTTP 200, 913194 byte HTML, 259 link, 144 olası duyuru"
     },
     "kudaka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-16",
-      "found": 0,
-      "diag": "/home -> HTTP 200, 11972 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 11861 byte HTML, 0 link, 0 olası duyuru | / -> HTTP 200, 11884 byte HTML, 0 link, 0 olası duyuru | /home (Playwright) -> HTTP 200, 11535 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "found": 126,
+      "diag": "/home -> HTTP 200, 101667 byte HTML, 196 link, 135 olası duyuru"
     },
     "serka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-16",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 11950 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 11924 byte HTML, 0 link, 0 olası duyuru | /destekler (Playwright) -> HTTP 200, 11543 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "found": 145,
+      "diag": "/destekler -> HTTP 200, 61685 byte HTML, 256 link, 198 olası duyuru"
     },
     "daka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-16",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 12174 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12202 byte HTML, 0 link, 0 olası duyuru | /destekler (Playwright) -> HTTP 200, 11806 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "found": 28,
+      "diag": "/destekler -> HTTP 200, 51353 byte HTML, 72 link, 49 olası duyuru"
     },
     "fka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-16",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 11888 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 11904 byte HTML, 0 link, 0 olası duyuru | / -> HTTP 200, 11886 byte HTML, 0 link, 0 olası duyuru | /destekler (Playwright) -> HTTP 200, 11433 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "found": 65,
+      "diag": "/destekler -> HTTP 404 | /duyurular -> HTTP 404 | / -> HTTP 200, 66520 byte HTML, 167 link, 73 olası duyuru"
     },
     "dika": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-16",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 12103 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12183 byte HTML, 0 link, 0 olası duyuru | /destekler (Playwright) -> HTTP 200, 11817 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "found": 27,
+      "diag": "/destekler -> HTTP 200, 58243 byte HTML, 161 link, 61 olası duyuru"
     },
     "bakka": {
       "ok": true,
@@ -28960,7 +28960,7 @@
     "https://www.gsb.gov.tr/tr/duyuru/303398-2026-yili-sozlesmeli-yurt-yonetim-personeli-ve-genclik-calisani-alimi-sozlu-sinav-duyurusu": {
       "title": "2Ekim20262026 YILI SÖZLEŞMELİ YURT YÖNETİM PERSONELİ ve GENÇLİK ÇALIŞANI ALIMI SÖZLÜ SINAV DUYURUSU",
       "url": "https://www.gsb.gov.tr/tr/duyuru/303398-2026-yili-sozlesmeli-yurt-yonetim-personeli-ve-genclik-calisani-alimi-sozlu-sinav-duyurusu",
-      "date": "2026-11-12",
+      "date": "2026-12-16",
       "on_tarihler": [],
       "source": "Gençlik ve Spor Bakanlığı",
       "source_id": "gsb",
@@ -31315,7 +31315,7 @@
     "https://www.gsb.gov.tr/tr/duyuru/304956-2026-yili-sozlesmeli-diyetisyen-psikolog-ve-sosyal-calismaci-alimi-sozlu-sinav-duyurusu": {
       "title": "23Ekim20262026 YILI SÖZLEŞMELİ DİYETİSYEN, PSİKOLOG VE SOSYAL ÇALIŞMACI ALIMI SÖZLÜ SINAV DUYURUSU",
       "url": "https://www.gsb.gov.tr/tr/duyuru/304956-2026-yili-sozlesmeli-diyetisyen-psikolog-ve-sosyal-calismaci-alimi-sozlu-sinav-duyurusu",
-      "date": "2026-11-12",
+      "date": "2026-12-16",
       "on_tarihler": [],
       "source": "Gençlik ve Spor Bakanlığı",
       "source_id": "gsb",
@@ -33550,7 +33550,7 @@
     "https://www.gsb.gov.tr/tr/duyuru/305422-2026-yili-gorevde-yukselme-ve-unvan-degisikligi-sinavi-sozlu-sinav-duyurusu": {
       "title": "12Kasım20262026 YILI GÖREVDE YÜKSELME VE ÜNVAN DEĞİŞİKLİĞİ SINAVI SÖZLÜ SINAV DUYURUSU",
       "url": "https://www.gsb.gov.tr/tr/duyuru/305422-2026-yili-gorevde-yukselme-ve-unvan-degisikligi-sinavi-sozlu-sinav-duyurusu",
-      "date": "2026-11-12",
+      "date": "2026-12-16",
       "on_tarihler": [],
       "source": "Gençlik ve Spor Bakanlığı",
       "source_id": "gsb",
@@ -33559,7 +33559,7 @@
     "https://www.gsb.gov.tr/tr/duyuru/305326-2026-yili-sozlesmeli-bilisim-personeli-alimi-sozluuygulamali-sinav-duyurusu": {
       "title": "9Kasım20262026 YILI SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIMI SÖZLÜ/UYGULAMALI SINAV DUYURUSU",
       "url": "https://www.gsb.gov.tr/tr/duyuru/305326-2026-yili-sozlesmeli-bilisim-personeli-alimi-sozluuygulamali-sinav-duyurusu",
-      "date": "2026-11-12",
+      "date": "2026-12-16",
       "on_tarihler": [],
       "source": "Gençlik ve Spor Bakanlığı",
       "source_id": "gsb",
@@ -36548,6 +36548,185 @@
       "on_tarihler": [],
       "source": "Kültür ve Turizm Bakanlığı",
       "source_id": "ktb",
+      "first_seen": "2026-12-16"
+    },
+    "https://ufukavrupa.org.tr/tr/haberler/firmalar-icin-ufuk-avrupa-bilgilendirme-toplantisi-18-aralik-2026-adana": {
+      "title": "Firmalar İçin Ufuk Avrupa Bilgilendirme Toplantısı, 18 Aralık 2026, Adana",
+      "url": "https://ufukavrupa.org.tr/tr/haberler/firmalar-icin-ufuk-avrupa-bilgilendirme-toplantisi-18-aralik-2026-adana",
+      "date": "2026-12-18",
+      "on_tarihler": [],
+      "source": "Ufuk Avrupa (Horizon Europe) Türkiye Ulusal Koordinasyon Ofisi",
+      "source_id": "horizon_avrupa",
+      "first_seen": "2026-12-16"
+    },
+    "https://ufukavrupa.org.tr/tr/haberler/kadin-liderligindeki-girisimler-icin-eit-supernovas-rocket-2027-basvurulari-acildi-son-gun": {
+      "title": "Kadın Liderliğindeki Girişimler için EIT Supernovas Rocket Up 2027 Başvuruları Açıldı - Son Gün: 22 Ocak 2027!",
+      "url": "https://ufukavrupa.org.tr/tr/haberler/kadin-liderligindeki-girisimler-icin-eit-supernovas-rocket-2027-basvurulari-acildi-son-gun",
+      "date": "2027-01-22",
+      "on_tarihler": [],
+      "source": "Ufuk Avrupa (Horizon Europe) Türkiye Ulusal Koordinasyon Ofisi",
+      "source_id": "horizon_avrupa",
+      "first_seen": "2026-12-16"
+    },
+    "https://ufukavrupa.org.tr/tr/haberler/ufuk-avrupa-msca-degisim-programi-staff-exchanges-2027-cagrisi-alaninda-odak-grup-egitimi": {
+      "title": "Ufuk Avrupa MSCA Değişim Programı (Staff Exchanges) 2027 Çağrısı alanında Odak Grup Eğitimi 14 Aralık 2026, İstanbul",
+      "url": "https://ufukavrupa.org.tr/tr/haberler/ufuk-avrupa-msca-degisim-programi-staff-exchanges-2027-cagrisi-alaninda-odak-grup-egitimi",
+      "date": "2026-12-14",
+      "on_tarihler": [],
+      "source": "Ufuk Avrupa (Horizon Europe) Türkiye Ulusal Koordinasyon Ofisi",
+      "source_id": "horizon_avrupa",
+      "first_seen": "2026-12-16"
+    },
+    "https://ufukavrupa.org.tr/tr/haberler/ufuk-avrupa-bilgi-gunu-ve-ag-kurma-etkinligi-7-ocak-2027-izmir-ekonomi-universitesi": {
+      "title": "Ufuk Avrupa Bilgi Günü ve Ağ Kurma Etkinliği  | 7 Ocak 2027  İzmir Ekonomi Üniversitesi",
+      "url": "https://ufukavrupa.org.tr/tr/haberler/ufuk-avrupa-bilgi-gunu-ve-ag-kurma-etkinligi-7-ocak-2027-izmir-ekonomi-universitesi",
+      "date": "2027-01-07",
+      "on_tarihler": [],
+      "source": "Ufuk Avrupa (Horizon Europe) Türkiye Ulusal Koordinasyon Ofisi",
+      "source_id": "horizon_avrupa",
+      "first_seen": "2026-12-16"
+    },
+    "https://ufukavrupa.org.tr/tr/haberler/msca-degisim-programinin-ufuk-avrupa-programindaki-son-cagrisi-acildi-13-nisan-2027de": {
+      "title": "MSCA Değişim Programı'nın Ufuk Avrupa Programı'ndaki son çağrısı açıldı. 13 Nisan 2027'de kapanıyor!",
+      "url": "https://ufukavrupa.org.tr/tr/haberler/msca-degisim-programinin-ufuk-avrupa-programindaki-son-cagrisi-acildi-13-nisan-2027de",
+      "date": "2027-04-13",
+      "on_tarihler": [],
+      "source": "Ufuk Avrupa (Horizon Europe) Türkiye Ulusal Koordinasyon Ofisi",
+      "source_id": "horizon_avrupa",
+      "first_seen": "2026-12-16"
+    },
+    "https://sivilalan.com/kurum/culturecivic-kultur-sanat-destek-programi/": {
+      "title": "CultureCIVIC",
+      "url": "https://sivilalan.com/kurum/culturecivic-kultur-sanat-destek-programi/",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Sivil Alan",
+      "source_id": "sivil_alan",
+      "first_seen": "2026-12-16"
+    },
+    "https://sivilalan.com/yerel-projelere-hibe-programi-2026-2027-yili-proje-basvuru-donemi-baslamistir/": {
+      "title": "Yerel Projelere Hibe Programı 2026-2027 yılı proje başvuru dönemi başlamıştır",
+      "url": "https://sivilalan.com/yerel-projelere-hibe-programi-2026-2027-yili-proje-basvuru-donemi-baslamistir/",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Sivil Alan",
+      "source_id": "sivil_alan",
+      "first_seen": "2026-12-16"
+    },
+    "https://sivilalan.com/kurum/japonya-buyukelciligi/": {
+      "title": "Japonya Büyükelçiliği",
+      "url": "https://sivilalan.com/kurum/japonya-buyukelciligi/",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Sivil Alan",
+      "source_id": "sivil_alan",
+      "first_seen": "2026-12-16"
+    },
+    "https://sivilalan.com/kentler-arasi-ag-gelistirme-hibe-programi-icin-altinci-acik-cagri/": {
+      "title": "Kentler Arası Ağ Geliştirme Hibe Programı için Altıncı Açık Çağrı",
+      "url": "https://sivilalan.com/kentler-arasi-ag-gelistirme-hibe-programi-icin-altinci-acik-cagri/",
+      "date": "2027-01-19",
+      "on_tarihler": [],
+      "source": "Sivil Alan",
+      "source_id": "sivil_alan",
+      "first_seen": "2026-12-16"
+    },
+    "https://sivilalan.com/birlikte-gucleniyoruz-programi-kapasite-gelistirme-egitimleri-ve-mentorluk-hizmet-alimi-sd261240/": {
+      "title": "Birlikte Güçleniyoruz Programı Kapasite Geliştirme Eğitimleri ve Mentörlük Hizmet Alımı (SD261240)",
+      "url": "https://sivilalan.com/birlikte-gucleniyoruz-programi-kapasite-gelistirme-egitimleri-ve-mentorluk-hizmet-alimi-sd261240/",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Sivil Alan",
+      "source_id": "sivil_alan",
+      "first_seen": "2026-12-16"
+    },
+    "https://sivilalan.com/birlikte-gucleniyoruz-programi-sosyal-etki-analizi-hizmet-alimi-sd261241/": {
+      "title": "Birlikte Güçleniyoruz Programı Sosyal Etki Analizi Hizmet Alımı (SD261241)",
+      "url": "https://sivilalan.com/birlikte-gucleniyoruz-programi-sosyal-etki-analizi-hizmet-alimi-sd261241/",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Sivil Alan",
+      "source_id": "sivil_alan",
+      "first_seen": "2026-12-16"
+    },
+    "https://www.ktb.gov.tr/TR-481155/ulusal-teknik-uzman-basvuru-cagrisi.html": {
+      "title": "Ulusal Teknik Uzman Başvuru Çağrısı",
+      "url": "https://www.ktb.gov.tr/TR-481155/ulusal-teknik-uzman-basvuru-cagrisi.html",
+      "date": "2026-12-16",
+      "on_tarihler": [],
+      "source": "Kültür ve Turizm Bakanlığı",
+      "source_id": "ktb",
+      "first_seen": "2026-12-16"
+    },
+    "https://www.ktb.gov.tr/TR-481150/67-sozlesmeli-personel-alimi-yedek-adaylar-hakkinda-duyuru-16122026--.html": {
+      "title": "67 SÖZLEŞMELİ PERSONEL ALIMI YEDEK ADAYLAR HAKKINDA DUYURU (16.12.2026)  ​",
+      "url": "https://www.ktb.gov.tr/TR-481150/67-sozlesmeli-personel-alimi-yedek-adaylar-hakkinda-duyuru-16122026--.html",
+      "date": "2026-12-16",
+      "on_tarihler": [
+        "2026-12-16"
+      ],
+      "source": "Kültür ve Turizm Bakanlığı",
+      "source_id": "ktb",
+      "first_seen": "2026-12-16"
+    },
+    "https://www.ktb.gov.tr/TR-481147/502-sozlesmeli-personel-alimi-yedek-adaylar-hakkinda-duyuru-16122026.html": {
+      "title": "502 SÖZLEŞMELİ PERSONEL ALIMI YEDEK ADAYLAR HAKKINDA DUYURU (16.12.2026)",
+      "url": "https://www.ktb.gov.tr/TR-481147/502-sozlesmeli-personel-alimi-yedek-adaylar-hakkinda-duyuru-16122026.html",
+      "date": "2026-12-16",
+      "on_tarihler": [
+        "2026-12-16"
+      ],
+      "source": "Kültür ve Turizm Bakanlığı",
+      "source_id": "ktb",
+      "first_seen": "2026-12-16"
+    },
+    "https://www.gsb.gov.tr/tr/duyuru/305900-2026-yili-sozlesmeli-bilisim-personeli-alimi-sozluuygulamali-sinav-sonuc-duyurusu": {
+      "title": "16Aralık20262026 YILI SÖZLEŞMELİ BİLİŞİM PERSONELİ ALIMI SÖZLÜ/UYGULAMALI SINAV SONUÇ DUYURUSU",
+      "url": "https://www.gsb.gov.tr/tr/duyuru/305900-2026-yili-sozlesmeli-bilisim-personeli-alimi-sozluuygulamali-sinav-sonuc-duyurusu",
+      "date": "2026-12-16",
+      "on_tarihler": [],
+      "source": "Gençlik ve Spor Bakanlığı",
+      "source_id": "gsb",
+      "first_seen": "2026-12-16"
+    },
+    "https://www.gsb.gov.tr/tr/haber-detay/306077-bakan-bak-okul-sporlarindaki-basari-bizleri-gelecek-adina-umutlandiriyor": {
+      "title": "BAKAN BAK: “OKUL SPORLARINDAKİ BAŞARI BİZLERİ GELECEK ADINA UMUTLANDIRIYOR”09.12.2026",
+      "url": "https://www.gsb.gov.tr/tr/haber-detay/306077-bakan-bak-okul-sporlarindaki-basari-bizleri-gelecek-adina-umutlandiriyor",
+      "date": "2026-12-09",
+      "on_tarihler": [
+        "2026-12-09"
+      ],
+      "source": "Gençlik ve Spor Bakanlığı",
+      "source_id": "gsb",
+      "first_seen": "2026-12-16"
+    },
+    "https://www.gsb.gov.tr/tr/haber-detay/306024-turkiyenin-ilk-spor-kulturu-arastirmasi-yayimlandi-her-100-kisiden-42si-spor-yapiyor": {
+      "title": "TÜRKİYE’NİN İLK SPOR KÜLTÜRÜ ARAŞTIRMASI YAYIMLANDI: HER 100 KİŞİDEN 42’Sİ SPOR YAPIYOR08.12.2026",
+      "url": "https://www.gsb.gov.tr/tr/haber-detay/306024-turkiyenin-ilk-spor-kulturu-arastirmasi-yayimlandi-her-100-kisiden-42si-spor-yapiyor",
+      "date": "2026-12-08",
+      "on_tarihler": [
+        "2026-12-08"
+      ],
+      "source": "Gençlik ve Spor Bakanlığı",
+      "source_id": "gsb",
+      "first_seen": "2026-12-16"
+    },
+    "https://oka.gov.tr/haber/corum-da-girisimcilik-ekosistemi-icin-fsmh-hukuki-kapasite-programi-basladi": {
+      "title": "15ARALIK2026Çorum’da Girişimcilik Ekosistemi İçin FSMH Hukuki Kapasite Programı Başladı",
+      "url": "https://oka.gov.tr/haber/corum-da-girisimcilik-ekosistemi-icin-fsmh-hukuki-kapasite-programi-basladi",
+      "date": "2026-12-15",
+      "on_tarihler": [],
+      "source": "OKA (Orta Karadeniz Kalkınma Ajansı)",
+      "source_id": "oka",
+      "first_seen": "2026-12-16"
+    },
+    "https://geka.gov.tr/tr/haber/soke-nin-turizm-ve-uretim-potansiyeline-geka-destegi": {
+      "title": "SÖKE’NİN TURİZM VE ÜRETİM POTANSİYELİNE GEKA DESTEĞİ",
+      "url": "https://geka.gov.tr/tr/haber/soke-nin-turizm-ve-uretim-potansiyeline-geka-destegi",
+      "date": null,
+      "on_tarihler": [],
+      "source": "GEKA (Güney Ege Kalkınma Ajansı)",
+      "source_id": "geka",
       "first_seen": "2026-12-16"
     }
   }
