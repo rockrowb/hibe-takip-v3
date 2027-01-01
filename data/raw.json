@@ -1,285 +1,285 @@
 {
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "source_status": {
     "ka_gov": {
       "ok": true,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 3,
-      "diag": "/destekler -> HTTP 200, 605432 byte HTML, 29 link, 23 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 605448 byte HTML, 29 link, 23 olası duyuru"
     },
     "teknofest": {
       "ok": true,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 26,
       "diag": "/tr/duyurular/ -> HTTP 200, 145747 byte HTML, 101 link, 38 olası duyuru"
     },
     "horizon_avrupa": {
       "ok": true,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 50,
       "diag": "/tr/haberler -> HTTP 200, 44653 byte HTML, 122 link, 55 olası duyuru"
     },
     "yatirimadestek": {
       "ok": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 0,
       "diag": "/gelismis-arama -> HTTP 200, 3855 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 3623 byte HTML, 0 link, 0 olası duyuru | /gelismis-arama (Playwright) -> HTTP 200, 81551 byte HTML, 9 link, 0 olası duyuru [Playwright ile]"
     },
     "kosgeb": {
       "ok": true,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 46,
       "diag": "/ -> HTTP 200, 110832 byte HTML, 159 link, 75 olası duyuru"
     },
     "iskur": {
       "ok": true,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 69,
-      "diag": "/duyurular/ -> HTTP 200, 207926 byte HTML, 327 link, 157 olası duyuru"
+      "diag": "/duyurular/ -> HTTP 200, 207930 byte HTML, 327 link, 157 olası duyuru"
     },
     "tkdk": {
       "ok": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 0,
       "diag": "/Duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyurular (Playwright) -> hata: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"https://www.tkdk.gov.tr/Duyurular\", waiting until \"networkidle\"\n"
     },
     "tubitak": {
       "ok": true,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 18,
       "diag": "/tr/duyuru -> HTTP 200, 93984 byte HTML, 212 link, 18 olası duyuru"
     },
     "ticaret_bakanligi": {
       "ok": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 0,
-      "diag": "/destekler -> hata: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler (Playwright) -> hata: Page.goto: net::ERR_CONNECTION_RESET at https://ticaret.gov.tr/destekler\nCall log:\nnavigating to \"https://ticaret.gov.tr/destekler\", waiting until \"networkidle\"\n"
+      "diag": "/destekler -> hata: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')) | /duyurular -> hata: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')) | /destekler (Playwright) -> hata: Page.goto: net::ERR_CONNECTION_RESET at https://ticaret.gov.tr/destekler\nCall log:\nnavigating to \"https://ticaret.gov.tr/destekler\", waiting until \"networkidle\"\n"
     },
     "ua_erasmus": {
       "ok": true,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 52,
       "diag": "/anasayfa/icerikler/teklif-cagrilari-ve-rehberler/ -> HTTP 200, 91101 byte HTML, 210 link, 151 olası duyuru"
     },
     "unesco_turkiye": {
       "ok": true,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 82,
       "diag": "/ -> HTTP 200, 904565 byte HTML, 121 link, 82 olası duyuru"
     },
     "sivil_dusun": {
-      "ok": false,
-      "checked": "2026-12-31",
-      "found": 0,
-      "diag": "/kategori/fon-hibe-destek-duyurulari/ -> HTTP 200, 12079 byte HTML, 0 link, 0 olası duyuru | /kategori/fon-hibe-destek-duyurulari/ (Playwright) -> HTTP 200, 11721 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "ok": true,
+      "checked": "2027-01-01",
+      "found": 25,
+      "diag": "/kategori/fon-hibe-destek-duyurulari/ -> HTTP 200, 224862 byte HTML, 92 link, 28 olası duyuru"
     },
     "sivil_alan": {
       "ok": true,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 47,
-      "diag": "/category/hibe-duyurulari/ -> HTTP 200, 32980 byte HTML, 113 link, 59 olası duyuru"
+      "diag": "/category/hibe-duyurulari/ -> HTTP 200, 35566 byte HTML, 115 link, 59 olası duyuru"
     },
     "undp_turkiye": {
       "ok": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 0,
       "diag": "/turkiye/news -> HTTP 403 | /turkiye/press-releases -> HTTP 403 | /turkiye/procurement-notices -> HTTP 403 | /turkiye/news (Playwright) -> HTTP 200, 302 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
     },
     "eu_funding_portal": {
       "ok": true,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 69,
       "diag": "/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals?isExactMatch=true&status=31094501,31094502,31094503&order=DESC&pageNumber=1&pageSize=50&sortBy=startDate -> HTTP 200, 59961 byte HTML, 1 link, 0 olası duyuru | /info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals?isExactMatch=true&status=31094501,31094502,31094503&order=DESC&pageNumber=1&pageSize=50&sortBy=startDate (Playwright) -> HTTP 200, 590500 byte HTML, 83 link, 72 olası duyuru [Playwright ile]"
     },
     "opusunity": {
       "ok": true,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 2,
-      "diag": "/@projeyonetimi -> HTTP 200, 44801 byte HTML, 12 link, 2 olası duyuru"
+      "diag": "/@projeyonetimi -> HTTP 200, 45210 byte HTML, 12 link, 2 olası duyuru"
     },
     "stgm": {
       "ok": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 0,
-      "diag": "/hibe-duyurulari -> HTTP 403 | /hibe-duyurulari (Playwright) -> HTTP 200, 45086 byte HTML, 2 link, 0 olası duyuru [Playwright ile]"
+      "diag": "/hibe-duyurulari -> HTTP 403 | /hibe-duyurulari (Playwright) -> HTTP 200, 45101 byte HTML, 2 link, 0 olası duyuru [Playwright ile]"
     },
     "cssp": {
       "ok": true,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 9,
       "diag": "/ihaleler -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: /ihaleler (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)'))) | /duyurular -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)'))) | / -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)'))) | /ihaleler (Playwright) -> HTTP 200, 32624 byte HTML, 44 link, 9 olası duyuru [Playwright ile]"
     },
     "ktb": {
       "ok": true,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 349,
-      "diag": "/TR-9857/duyurular.html -> HTTP 404 | /duyurular -> HTTP 404 | / -> HTTP 200, 215074 byte HTML, 579 link, 384 olası duyuru"
+      "diag": "/TR-9857/duyurular.html -> HTTP 404 | /duyurular -> HTTP 404 | / -> HTTP 200, 214772 byte HTML, 579 link, 384 olası duyuru"
     },
     "tarim_orman": {
       "ok": true,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 69,
-      "diag": "/Haberler -> HTTP 404 | /Duyuru -> HTTP 200, 16182 byte HTML, 4 link, 2 olası duyuru | / -> HTTP 200, 392189 byte HTML, 284 link, 212 olası duyuru"
+      "diag": "/Haberler -> HTTP 404 | /Duyuru -> HTTP 200, 16181 byte HTML, 4 link, 2 olası duyuru | / -> HTTP 200, 392795 byte HTML, 286 link, 212 olası duyuru"
     },
     "gsb": {
       "ok": true,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 22,
-      "diag": "/Haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> HTTP 200, 47652 byte HTML, 106 link, 59 olası duyuru"
+      "diag": "/Haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> HTTP 200, 47188 byte HTML, 106 link, 59 olası duyuru"
     },
     "istka": {
       "ok": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 0,
       "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /tr/basvuru-cagrilari -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler (Playwright) -> hata: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"https://www.istka.org.tr/destekler\", waiting until \"networkidle\"\n"
     },
     "ankaraka": {
       "ok": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 0,
       "diag": "/ajans-destek-programlari -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /ajans-destek-programlari (Playwright) -> hata: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"https://ankaraka.org.tr/ajans-destek-programlari\", waiting until \"networkidle\"\n"
     },
     "izka": {
       "ok": true,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 16,
       "diag": "/destekler -> HTTP 200, 75783 byte HTML, 56 link, 21 olası duyuru"
     },
     "bebka": {
       "ok": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 0,
       "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler (Playwright) -> hata: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"https://bebka.org.tr/destekler\", waiting until \"networkidle\"\n"
     },
     "karacadag": {
       "ok": true,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 19,
       "diag": "/destekler/ -> HTTP 200, 48798 byte HTML, 54 link, 30 olası duyuru"
     },
     "cka": {
-      "ok": false,
-      "checked": "2026-12-31",
-      "found": 0,
-      "diag": "/tr/guncel-destekler -> HTTP 200, 12050 byte HTML, 0 link, 0 olası duyuru | /tr/guncel-destek -> HTTP 200, 12087 byte HTML, 0 link, 0 olası duyuru | /tr/guncel-destekler (Playwright) -> HTTP 200, 11732 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "ok": true,
+      "checked": "2027-01-01",
+      "found": 20,
+      "diag": "/tr/guncel-destekler -> HTTP 200, 37147 byte HTML, 106 link, 45 olası duyuru"
     },
     "baka": {
       "ok": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 0,
       "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler (Playwright) -> hata: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"https://www.baka.org.tr/destekler\", waiting until \"networkidle\"\n"
     },
     "dogaka": {
-      "ok": false,
-      "checked": "2026-12-31",
-      "found": 0,
-      "diag": "/destekler/destekler -> HTTP 200, 12048 byte HTML, 0 link, 0 olası duyuru | /medya/guncel-duyurular -> HTTP 200, 12087 byte HTML, 0 link, 0 olası duyuru | /destekler/destekler (Playwright) -> HTTP 200, 11677 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "ok": true,
+      "checked": "2027-01-01",
+      "found": 76,
+      "diag": "/destekler/destekler -> HTTP 200, 45652 byte HTML, 185 link, 112 olası duyuru"
     },
     "mevka": {
-      "ok": false,
-      "checked": "2026-12-31",
-      "found": 0,
-      "diag": "/destekler/guncel-destek-programlari -> HTTP 200, 12104 byte HTML, 0 link, 0 olası duyuru | /destekler/guncel-destek-programlari (Playwright) -> HTTP 200, 11611 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "ok": true,
+      "checked": "2027-01-01",
+      "found": 1,
+      "diag": "/destekler/guncel-destek-programlari -> HTTP 404 | /destekler/guncel-destek-programlari (Playwright) -> HTTP 200, 4843 byte HTML, 5 link, 1 olası duyuru [Playwright ile]"
     },
     "oka": {
-      "ok": false,
-      "checked": "2026-12-31",
-      "found": 0,
-      "diag": "/ -> HTTP 200, 11957 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12016 byte HTML, 0 link, 0 olası duyuru | / (Playwright) -> HTTP 200, 11558 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "ok": true,
+      "checked": "2027-01-01",
+      "found": 45,
+      "diag": "/ -> HTTP 200, 125101 byte HTML, 282 link, 64 olası duyuru"
     },
     "doka": {
-      "ok": false,
-      "checked": "2026-12-31",
-      "found": 0,
-      "diag": "/acik-destekler -> HTTP 200, 12053 byte HTML, 0 link, 0 olası duyuru | /destekler -> HTTP 200, 12064 byte HTML, 0 link, 0 olası duyuru | / -> HTTP 200, 12017 byte HTML, 0 link, 0 olası duyuru | /acik-destekler (Playwright) -> HTTP 200, 11628 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "ok": true,
+      "checked": "2027-01-01",
+      "found": 21,
+      "diag": "/acik-destekler -> HTTP 404 | /destekler -> HTTP 404 | / -> HTTP 200, 236799 byte HTML, 134 link, 53 olası duyuru"
     },
     "oran": {
-      "ok": false,
-      "checked": "2026-12-31",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 11998 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12028 byte HTML, 0 link, 0 olası duyuru | /destekler (Playwright) -> HTTP 200, 11647 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "ok": true,
+      "checked": "2027-01-01",
+      "found": 78,
+      "diag": "/destekler -> HTTP 404 | /duyurular -> HTTP 200, 108088 byte HTML, 184 link, 122 olası duyuru"
     },
     "marka": {
       "ok": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 0,
       "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler (Playwright) -> hata: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"https://www.marka.org.tr/destekler\", waiting until \"networkidle\"\n"
     },
     "gmka": {
       "ok": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 0,
       "diag": "/acik-destek-programlari -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /acik-destek-programlari (Playwright) -> hata: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"https://www.gmka.gov.tr/acik-destek-programlari\", waiting until \"networkidle\"\n"
     },
     "geka": {
       "ok": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 0,
       "diag": "/ -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /tr/basvurusu-devam-eden-destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / (Playwright) -> hata: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"https://geka.gov.tr/\", waiting until \"networkidle\"\n"
     },
     "ika": {
-      "ok": false,
-      "checked": "2026-12-31",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 12078 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12028 byte HTML, 0 link, 0 olası duyuru | /destekler (Playwright) -> HTTP 200, 11585 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "ok": true,
+      "checked": "2027-01-01",
+      "found": 2,
+      "diag": "/destekler -> HTTP 200, 270690 byte HTML, 315 link, 226 olası duyuru | /duyurular -> HTTP 200, 37149 byte HTML, 120 link, 61 olası duyuru"
     },
     "trakyaka": {
       "ok": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 0,
       "diag": "/tr/33286/DESTEKLER -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /tr/33286/DESTEKLER (Playwright) -> hata: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"https://www.trakyaka.org.tr/tr/33286/DESTEKLER\", waiting until \"networkidle\"\n"
     },
     "zafer": {
       "ok": true,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 80,
-      "diag": "/destekler -> HTTP 200, 262682 byte HTML, 165 link, 83 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 262639 byte HTML, 165 link, 83 olası duyuru"
     },
     "ahika": {
       "ok": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 0,
       "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler (Playwright) -> hata: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"https://www.ahika.gov.tr/destekler\", waiting until \"networkidle\"\n"
     },
     "kuzka": {
-      "ok": false,
-      "checked": "2026-12-31",
-      "found": 0,
-      "diag": "/ -> HTTP 200, 12062 byte HTML, 0 link, 0 olası duyuru | /destekler -> HTTP 200, 11965 byte HTML, 0 link, 0 olası duyuru | / (Playwright) -> HTTP 200, 11591 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "ok": true,
+      "checked": "2027-01-01",
+      "found": 115,
+      "diag": "/ -> HTTP 200, 916176 byte HTML, 260 link, 144 olası duyuru"
     },
     "kudaka": {
       "ok": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 0,
       "diag": "/home -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /home (Playwright) -> hata: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"https://kudaka.gov.tr/home\", waiting until \"networkidle\"\n"
     },
     "serka": {
       "ok": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 0,
       "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler (Playwright) -> hata: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"https://www.serka.gov.tr/destekler\", waiting until \"networkidle\"\n"
     },
     "daka": {
-      "ok": false,
-      "checked": "2026-12-31",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 11942 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 11994 byte HTML, 0 link, 0 olası duyuru | /destekler (Playwright) -> HTTP 200, 11586 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "ok": true,
+      "checked": "2027-01-01",
+      "found": 28,
+      "diag": "/destekler -> HTTP 200, 51353 byte HTML, 72 link, 49 olası duyuru"
     },
     "fka": {
       "ok": false,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 0,
       "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler (Playwright) -> hata: Page.goto: Timeout 30000ms exceeded.\nCall log:\nnavigating to \"https://fka.gov.tr/destekler\", waiting until \"networkidle\"\n"
     },
     "dika": {
-      "ok": false,
-      "checked": "2026-12-31",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 12059 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12013 byte HTML, 0 link, 0 olası duyuru | /destekler (Playwright) -> HTTP 200, 11738 byte HTML, 0 link, 0 olası duyuru [Playwright ile]"
+      "ok": true,
+      "checked": "2027-01-01",
+      "found": 27,
+      "diag": "/destekler -> HTTP 200, 58243 byte HTML, 161 link, 61 olası duyuru"
     },
     "bakka": {
       "ok": true,
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "found": 34,
       "diag": "/duyurular -> HTTP 200, 294762 byte HTML, 108 link, 68 olası duyuru"
     }
@@ -38099,6 +38099,44 @@
       "source": "Gençlik ve Spor Bakanlığı",
       "source_id": "gsb",
       "first_seen": "2026-12-31"
+    },
+    "https://www.tarimorman.gov.tr/Haber/7480/Ciftcilere-2863-Milyon-Liralik-Tarimsal-Destekleme-Odemesi-Yapilacak": {
+      "title": "ÇİFTÇİLERE 286,3 MİLYON LİRALIK TARIMSAL DESTEKLEME ÖDEMESİ YAPILACAK",
+      "url": "https://www.tarimorman.gov.tr/Haber/7480/Ciftcilere-2863-Milyon-Liralik-Tarimsal-Destekleme-Odemesi-Yapilacak",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Tarım ve Orman Bakanlığı",
+      "source_id": "tarim_orman",
+      "first_seen": "2027-01-01"
+    },
+    "https://www.gsb.gov.tr/tr/haber-detay/306167-bakan-baktan-abdullah-kigili-icin-taziye-mesaji": {
+      "title": "BAKAN BAK’TAN ABDULLAH KİĞILI İÇİN TAZİYE MESAJI14.12.2026",
+      "url": "https://www.gsb.gov.tr/tr/haber-detay/306167-bakan-baktan-abdullah-kigili-icin-taziye-mesaji",
+      "date": "2026-12-14",
+      "on_tarihler": [
+        "2026-12-14"
+      ],
+      "source": "Gençlik ve Spor Bakanlığı",
+      "source_id": "gsb",
+      "first_seen": "2027-01-01"
+    },
+    "https://oka.gov.tr/haber/kadin-emegi-yenilikci-urunlerle-ekonomik-degere-donusuyor": {
+      "title": "30ARALIK2026Kadın Emeği Yenilikçi Ürünlerle Ekonomik Değere Dönüşüyor",
+      "url": "https://oka.gov.tr/haber/kadin-emegi-yenilikci-urunlerle-ekonomik-degere-donusuyor",
+      "date": "2026-12-30",
+      "on_tarihler": [],
+      "source": "OKA (Orta Karadeniz Kalkınma Ajansı)",
+      "source_id": "oka",
+      "first_seen": "2027-01-01"
+    },
+    "https://oka.gov.tr/haber/2026-yilinin-son-yonetim-kurulu-toplantisi-amasya-da-gerceklestirildi": {
+      "title": "30ARALIK20262026 Yılının Son Yönetim Kurulu Toplantısı Amasya’da Gerçekleştirildi",
+      "url": "https://oka.gov.tr/haber/2026-yilinin-son-yonetim-kurulu-toplantisi-amasya-da-gerceklestirildi",
+      "date": "2026-12-30",
+      "on_tarihler": [],
+      "source": "OKA (Orta Karadeniz Kalkınma Ajansı)",
+      "source_id": "oka",
+      "first_seen": "2027-01-01"
     }
   }
 }
